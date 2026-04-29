@@ -66,7 +66,7 @@ export default function ApaItuSarangBurungWaletContent() {
             </Link>
             <ChevronLeft className="w-4 h-4 rotate-180" />
             <span className="text-zinc-900 font-medium truncate max-w-xs md:max-w-md">
-              Apa itu Sarang Burung Walet?
+              Apa itu Sarang Burung Walet ?
             </span>
           </nav>
 

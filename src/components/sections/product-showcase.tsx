@@ -171,13 +171,13 @@ export function ProductShowcase({ products = [] }: ProductShowcaseProps) {
                   <div className="absolute top-4 left-6">
                     <div className="bg-white/90 backdrop-blur-sm rounded-full px-4 py-2 flex items-center gap-2">
                       <Sparkles className="w-4 h-4 text-green-600" />
-                      <span className="text-sm font-bold text-gray-700">Premium Quality</span>
+                      <span className="text-sm font-bold text-gray-700">Kualitas Premium</span>
                     </div>
                   </div>
                   <div className="absolute top-4 right-6">
                     <div className="bg-white/20 backdrop-blur-sm rounded-full px-3 py-1">
                       <span className="text-xs font-semibold text-white">
-                        {product.category || "Product"}
+                        {product.category || "Produk"}
                       </span>
                     </div>
                   </div>
@@ -215,7 +215,7 @@ export function ProductShowcase({ products = [] }: ProductShowcaseProps) {
                       <ArrowRight className="w-4 h-4" />
                     </button>
                     <button className="px-6 bg-gray-100 hover:bg-gray-200 text-gray-700 font-semibold py-3 rounded-xl transition-all duration-300">
-                      Quote
+                      Penawaran
                     </button>
                   </div>
                 </div>
@@ -243,8 +243,8 @@ export function ProductShowcase({ products = [] }: ProductShowcaseProps) {
                 Tim kami siap membantu Anda menemukan produk yang tepat sesuai kebutuhan.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <button className="px-8 py-4 bg-white text-green-600 hover:bg-gray-50 font-bold rounded-xl transition-all duration-300 hover:shadow-lg hover:scale-105 flex items-center justify-center gap-2">
-                  <span>Hubungi Sales</span>
+                  <button className="px-8 py-4 bg-white text-green-600 hover:bg-gray-50 font-bold rounded-xl transition-all duration-300 hover:shadow-lg hover:scale-105 flex items-center justify-center gap-2">
+                  <span>Hubungi Tim Sales</span>
                   <ArrowRight className="w-5 h-5" />
                 </button>
               </div>

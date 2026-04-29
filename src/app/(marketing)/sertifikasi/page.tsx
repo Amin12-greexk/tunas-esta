@@ -18,10 +18,10 @@ export default async function SertifikasiPage() {
   const sertifikasi = await fetchSanity<Sertifikasi[]>(qAllSertifikasi);
 
   const certBenefits = [
-    { icon: Shield, title: "Quality Assurance", description: "All products meet international standards" },
-    { icon: Award, title: "Global Recognition", description: "Certified by leading international bodies" },
-    { icon: CheckCircle, title: "Food Safety", description: "HACCP and ISO 22000 compliant" },
-    { icon: FileCheck, title: "Regular Audits", description: "Continuous monitoring and improvement" },
+    { icon: Shield, title: "Jaminan Kualitas", description: "Semua produk memenuhi standar internasional" },
+    { icon: Award, title: "Pengakuan Global", description: "Bersertifikat oleh lembaga internasional terkemuka" },
+    { icon: CheckCircle, title: "Keamanan Pangan", description: "Memenuhi standar HACCP dan ISO 22000" },
+    { icon: FileCheck, title: "Audit Berkala", description: "Pemantauan dan peningkatan berkelanjutan" },
   ];
 
   return (
@@ -36,11 +36,11 @@ export default async function SertifikasiPage() {
           <div className="max-w-4xl mx-auto text-center text-white">
             <div className="inline-flex items-center gap-2 px-4 py-2 mb-6 text-sm font-semibold bg-white/20 backdrop-blur-sm rounded-full">
               <Shield className="w-4 h-4" aria-hidden="true" />
-              <span>Certified Excellence</span>
+              <span>Keunggulan Bersertifikat</span>
             </div>
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6">Our Certifications</h1>
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6">Sertifikasi Kami</h1>
             <p className="text-lg md:text-xl text-brand-100 max-w-3xl mx-auto">
-              Committed to the highest standards of quality, safety, and sustainability through internationally recognized certifications
+              Berkomitmen pada standar kualitas, keamanan, dan keberlanjutan tertinggi melalui sertifikasi yang diakui secara internasional
             </p>
           </div>
         </div>
@@ -50,9 +50,9 @@ export default async function SertifikasiPage() {
       <section className="py-16 bg-gradient-to-b from-white to-zinc-50">
         <div className="container">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-zinc-900 mb-4">Why Certifications Matter</h2>
+            <h2 className="text-3xl md:text-4xl font-bold text-zinc-900 mb-4">Mengapa Sertifikasi Penting</h2>
             <p className="text-lg text-zinc-600 max-w-2xl mx-auto">
-              Our certifications ensure that every product meets the highest international standards
+              Sertifikasi kami memastikan setiap produk memenuhi standar internasional tertinggi
             </p>
           </div>
 
@@ -76,8 +76,8 @@ export default async function SertifikasiPage() {
       <section className="py-16 bg-white">
         <div className="container">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-zinc-900 mb-4">Our Active Certifications</h2>
-            <p className="text-lg text-zinc-600">Click on any certificate to view details</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-zinc-900 mb-4">Sertifikasi Aktif Kami</h2>
+            <p className="text-lg text-zinc-600">Klik pada sertifikat untuk melihat detailnya</p>
           </div>
 
           {sertifikasi?.length ? (
@@ -91,8 +91,8 @@ export default async function SertifikasiPage() {
               <div className="inline-flex items-center justify-center w-20 h-20 mb-6 bg-zinc-100 rounded-full">
                 <Award className="w-10 h-10 text-zinc-400" aria-hidden="true" />
               </div>
-              <h3 className="text-xl font-semibold text-zinc-700 mb-2">Certifications Coming Soon</h3>
-              <p className="text-zinc-500">We&apos;re in the process of updating our certification information</p>
+              <h3 className="text-xl font-semibold text-zinc-700 mb-2">Sertifikasi Segera Hadir</h3>
+              <p className="text-zinc-500">Kami sedang dalam proses memperbarui informasi sertifikasi kami</p>
             </div>
           )}
         </div>
@@ -109,14 +109,14 @@ export default async function SertifikasiPage() {
               <div className="relative">
                 <div className="inline-flex items-center gap-2 px-3 py-1.5 mb-4 text-xs font-semibold bg-brand-50 text-brand-700 rounded-full border border-brand-100">
                   <FileCheck className="w-4 h-4" aria-hidden="true" />
-                  Verified Documents
+                  Dokumen Terverifikasi
                 </div>
 
                 <h3 className="text-2xl md:text-3xl font-bold text-zinc-900">
-                  Need official copies, audits, or compliance details?
+                  Butuh salinan resmi, audit, atau rincian kepatuhan?
                 </h3>
                 <p className="mt-3 text-zinc-600">
-                  Get our latest certificate pack (HACCP, ISO 22000:2018, Halal MUI, BPOM) or talk to our team for verification and vendor onboarding.
+                  Dapatkan paket sertifikat terbaru kami (HACCP, ISO 22000:2018, Halal MUI, BPOM) atau hubungi tim kami untuk verifikasi dan pendaftaran vendor.
                 </p>
 
                 <div className="mt-8 flex flex-col sm:flex-row gap-3">
@@ -125,7 +125,7 @@ export default async function SertifikasiPage() {
                     className="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-brand-600 text-white font-semibold hover:bg-brand-700 hover:shadow-lg transition w-full sm:w-auto"
                     aria-label="Contact our team"
                   >
-                    Contact Our Team
+                    Hubungi Tim Kami
                   </Link>
                   <Link
                     href="/files/certificate-pack.pdf"
@@ -134,12 +134,12 @@ export default async function SertifikasiPage() {
                     aria-label="Download certificate pack PDF"
                   >
                     <Download className="w-5 h-5 mr-2" aria-hidden="true" />
-                    Download Pack (PDF)
+                    Unduh Paket (PDF)
                   </Link>
                 </div>
 
                 <p className="mt-4 text-xs text-zinc-500">
-                  * If you need notarized or wet-stamp copies, please mention your company details and required format in the message.
+                  * Jika Anda memerlukan salinan bernotaris atau stempel basah, harap sebutkan detail perusahaan dan format yang dibutuhkan dalam pesan Anda.
                 </p>
               </div>
             </div>

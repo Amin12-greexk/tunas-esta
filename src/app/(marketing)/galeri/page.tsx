@@ -42,9 +42,9 @@ export default function GaleriPage() {
 
         const normalized: ImageItem[] = (photos ?? []).map((p) => ({
           id: p._id,
-          title: p.caption || "Untitled",
+          title: p.caption || "Tanpa Judul",
           imageUrl: p.imageUrl,
-          category: p.category || p.album?.judul || "Uncategorized",
+          category: p.category || p.album?.judul || "Tidak Dikategorikan",
           description: p.album?.judul ? `Album: ${p.album.judul}` : "",
         }));
         setImages(normalized);
@@ -99,11 +99,11 @@ export default function GaleriPage() {
           >
             <span className="inline-flex items-center gap-2 px-4 py-2 mb-6 text-sm font-semibold bg-white/20 backdrop-blur-sm rounded-full">
               <Camera className="w-4 h-4" />
-              Visual Journey
+              Perjalanan Visual
             </span>
-            <h1 className="text-5xl md:text-6xl font-bold mb-6">Our Gallery</h1>
+            <h1 className="text-5xl md:text-6xl font-bold mb-6">Galeri Kami</h1>
             <p className="text-lg md:text-xl text-brand-100">
-              Explore our facilities, products, and moments that define our journey of excellence
+              Jelajahi fasilitas, produk, dan momen yang mendefinisikan perjalanan keunggulan kami
             </p>
           </motion.div>
         </div>
@@ -193,8 +193,8 @@ export default function GaleriPage() {
                   <div className="inline-flex items-center justify-center w-20 h-20 mb-6 bg-zinc-100 rounded-full">
                     <Camera className="w-10 h-10 text-zinc-400" />
                   </div>
-                  <h3 className="text-xl font-semibold text-zinc-700 mb-2">No images in this category</h3>
-                  <p className="text-zinc-500">Try selecting a different category</p>
+                  <h3 className="text-xl font-semibold text-zinc-700 mb-2">Tidak ada gambar di kategori ini</h3>
+                  <p className="text-zinc-500">Coba pilih kategori lain</p>
                 </div>
               )}
             </>

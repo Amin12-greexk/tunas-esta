@@ -41,7 +41,7 @@ export function CertificationCard({
             : "bg-orange-100 text-orange-700"
         }`}>
           <CheckCircle className="w-3 h-3" />
-          {isActive ? "Active" : "Renewal Required"}
+          {isActive ? "Aktif" : "Perlu Diperbarui"}
         </div>
 
         {/* Certificate Image/Preview */}
@@ -60,7 +60,7 @@ export function CertificationCard({
             <div className="flex items-center justify-center h-full">
               <div className="text-center">
                 <Award className="w-16 h-16 text-brand-300 mx-auto mb-2" />
-                <p className="text-sm text-brand-400 font-medium">Certificate</p>
+                <p className="text-sm text-brand-400 font-medium">Sertifikat</p>
               </div>
             </div>
           )}
@@ -95,7 +95,7 @@ export function CertificationCard({
                   </svg>
                 </div>
                 <div className="flex-1">
-                  <p className="text-xs text-zinc-500">Certificate Number</p>
+                  <p className="text-xs text-zinc-500">Nomor Sertifikat</p>
                   <p className="text-sm font-medium text-zinc-700">{nomor}</p>
                 </div>
               </div>
@@ -105,7 +105,7 @@ export function CertificationCard({
               <div className="flex items-start gap-3">
                 <Building className="w-5 h-5 text-zinc-400 mt-0.5" />
                 <div className="flex-1">
-                  <p className="text-xs text-zinc-500">Issuing Body</p>
+                  <p className="text-xs text-zinc-500">Lembaga Penerbit</p>
                   <p className="text-sm font-medium text-zinc-700">{lembaga}</p>
                 </div>
               </div>
@@ -115,7 +115,7 @@ export function CertificationCard({
               <div className="flex items-start gap-3">
                 <Calendar className="w-5 h-5 text-zinc-400 mt-0.5" />
                 <div className="flex-1">
-                  <p className="text-xs text-zinc-500">Valid Until</p>
+                  <p className="text-xs text-zinc-500">Berlaku Hingga</p>
                   <p className="text-sm font-medium text-zinc-700">
                     {format(new Date(berlakuSampai), "dd MMMM yyyy")}
                   </p>
@@ -126,7 +126,7 @@ export function CertificationCard({
 
           {/* Action Button */}
           <button className="mt-6 w-full py-3 bg-brand-50 text-brand-600 rounded-xl font-semibold hover:bg-brand-100 transition-colors flex items-center justify-center gap-2 group/btn">
-            View Certificate
+            Lihat Sertifikat
             <ExternalLink className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
           </button>
         </div>

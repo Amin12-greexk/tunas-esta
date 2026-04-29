@@ -109,8 +109,8 @@ export function CertificationsSection() {
   ];
 
   const additionalCerts = [
-    { name: "GMP", description: "Good Manufacturing Practice" },
-    { name: "SSOP", description: "Sanitation Standard Operating Procedure" },
+    { name: "GMP", description: "Cara Produksi yang Baik" },
+    { name: "SSOP", description: "Prosedur Operasi Standar Sanitasi" },
     { name: "Organic", description: "Sertifikasi Produk Organik" },
     { name: "Export License", description: "Izin Ekspor Kemendag" }
   ];
@@ -185,12 +185,12 @@ export function CertificationsSection() {
                     <div className="mt-6 pt-6 border-t border-gray-200/50">
                       <div className="grid sm:grid-cols-2 gap-4 text-sm">
                         <div>
-                          <span className="font-semibold text-gray-700">Valid Until:</span>
+                          <span className="font-semibold text-gray-700">Berlaku Hingga:</span>
                           <br />
                           <span className={cert.textColor}>{cert.validUntil}</span>
                         </div>
                         <div>
-                          <span className="font-semibold text-gray-700">Certified By:</span>
+                          <span className="font-semibold text-gray-700">Disertifikasi Oleh:</span>
                           <br />
                           <span className={cert.textColor}>{cert.certBody}</span>
                         </div>

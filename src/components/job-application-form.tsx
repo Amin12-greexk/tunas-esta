@@ -240,9 +240,9 @@ export function JobApplicationForm({
             >
               <option value="">Pilih ketersediaan</option>
               <option value="immediately">Siap segera</option>
-              <option value="2weeks">Notice 2 minggu</option>
-              <option value="1month">Notice 1 bulan</option>
-              <option value="2months">Notice 2 bulan</option>
+              <option value="2weeks">2 minggu lagi</option>
+              <option value="1month">1 bulan lagi</option>
+              <option value="2months">2 bulan lagi</option>
               <option value="other">Lainnya</option>
             </select>
             {errors.availability && (
@@ -343,7 +343,7 @@ export function JobApplicationForm({
               type="button"
               onClick={() => setResumeFile(null)}
               className="absolute right-2 top-2 rounded-lg bg-red-100 p-1 text-red-600 transition-colors hover:bg-red-200"
-              aria-label="Remove uploaded resume"
+              aria-label="Hapus CV yang diunggah"
             >
               <X className="h-4 w-4" />
             </button>

@@ -11,7 +11,7 @@ const stats = [
     icon: TrendingUp,
     value: 25,
     suffix: "+",
-    label: "Years of Excellence",
+    label: "Tahun Keunggulan",
     color: "text-brand-600",
     bgColor: "bg-brand-50",
   },
@@ -19,7 +19,7 @@ const stats = [
     icon: Users,
     value: 500,
     suffix: "+",
-    label: "Happy Customers",
+    label: "Pelanggan Puas",
     color: "text-blue-600",
     bgColor: "bg-blue-50",
   },
@@ -27,7 +27,7 @@ const stats = [
     icon: Globe,
     value: 30,
     suffix: "+",
-    label: "Export Countries",
+    label: "Negara Ekspor",
     color: "text-green-600",
     bgColor: "bg-green-50",
   },
@@ -35,7 +35,7 @@ const stats = [
     icon: Award,
     value: 15,
     suffix: "+",
-    label: "Quality Certifications",
+    label: "Sertifikasi Kualitas",
     color: "text-purple-600",
     bgColor: "bg-purple-50",
   },
@@ -89,13 +89,13 @@ export function Stats() {
             transition={{ duration: 0.6 }}
           >
             <span className="inline-block px-4 py-2 mb-4 text-sm font-semibold text-brand-600 bg-brand-50 rounded-full">
-              Our Impact
+              Dampak Kami
             </span>
             <h2 className="text-3xl md:text-4xl font-bold text-zinc-900 mb-4">
-              Numbers That <span className="text-brand-600">Speak</span>
+              Angka yang <span className="text-brand-600">Bicara</span>
             </h2>
             <p className="text-lg text-zinc-600 max-w-2xl mx-auto">
-              Our commitment to quality and excellence has earned us the trust of customers worldwide
+              Komitmen kami terhadap kualitas dan keunggulan telah memenangkan kepercayaan pelanggan di seluruh dunia
             </p>
           </motion.div>
         </div>

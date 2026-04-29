@@ -58,10 +58,10 @@ export default async function ProdukDetailPage({
   }
 
   const features = [
-    { icon: Shield, label: "100% Natural", desc: "No preservatives or additives" },
-    { icon: Award, label: "Premium Grade", desc: `Grade ${product.grade ?? "A"} quality` },
-    { icon: Globe, label: "Export Quality", desc: "International standards" },
-    { icon: Package, label: "Safe Packaging", desc: "Vacuum sealed freshness" },
+    { icon: Shield, label: "100% Alami", desc: "Tanpa pengawet atau bahan tambahan" },
+    { icon: Award, label: "Grade Premium", desc: `Grade ${product.grade ?? "A"} kualitas` },
+    { icon: Globe, label: "Kualitas Ekspor", desc: "Standar internasional" },
+    { icon: Package, label: "Kemasan Aman", desc: "Vacuum sealed untuk kesegaran" },
   ];
 
   return (
@@ -70,9 +70,9 @@ export default async function ProdukDetailPage({
       <section className="py-8 bg-gradient-to-b from-zinc-50 to-white">
         <div className="container">
           <nav className="flex items-center gap-2 text-sm text-zinc-600">
-            <Link href="/" className="hover:text-brand-600 transition-colors">Home</Link>
+            <Link href="/" className="hover:text-brand-600 transition-colors">Beranda</Link>
             <ChevronLeft className="w-4 h-4 rotate-180" />
-            <Link href="/produk" className="hover:text-brand-600 transition-colors">Products</Link>
+            <Link href="/produk" className="hover:text-brand-600 transition-colors">Produk</Link>
             <ChevronLeft className="w-4 h-4 rotate-180" />
             <span className="text-zinc-900 font-medium">{product.nama}</span>
           </nav>
@@ -142,7 +142,7 @@ export default async function ProdukDetailPage({
                       <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
                     ))}
                   </div>
-                  <span className="text-zinc-600">(5.0) • 100+ Reviews</span>
+                  <span className="text-zinc-600">(5.0) • 100+ Ulasan</span>
                 </div>
                 <p className="text-lg text-zinc-600 leading-relaxed">
                   {product.deskripsi}
@@ -165,7 +165,7 @@ export default async function ProdukDetailPage({
               {/* Specifications */}
               {product.spesifikasi?.length ? (
                 <div className="mb-8">
-                  <h2 className="text-xl font-bold text-zinc-900 mb-4">Specifications</h2>
+                  <h2 className="text-xl font-bold text-zinc-900 mb-4">Spesifikasi</h2>
                   <ul className="space-y-3">
                     {product.spesifikasi.map((spec, index) => (
                       <li key={index} className="flex items-start gap-3">
@@ -183,14 +183,14 @@ export default async function ProdukDetailPage({
                   href="/kontak"
                   className="flex-1 px-8 py-4 bg-brand-600 text-white text-center rounded-full font-semibold hover:bg-brand-700 transition-colors shadow-xl hover:shadow-2xl"
                 >
-                  Get Quote
+                  Dapatkan Penawaran
                 </Link>
                 <button
                   type="button"
                   className="flex-1 px-8 py-4 bg-white text-brand-600 border-2 border-brand-600 rounded-full font-semibold hover:bg-brand-50 transition-colors flex items-center justify-center gap-2"
                 >
                   <Download className="w-5 h-5" />
-                  Download Spec Sheet
+                  Unduh Lembar Spesifikasi
                 </button>
                 <button
                   type="button"
@@ -205,7 +205,7 @@ export default async function ProdukDetailPage({
               <div className="flex flex-wrap gap-6 pt-8 border-t">
                 <div className="flex items-center gap-2 text-sm text-zinc-600">
                   <CheckCircle className="w-5 h-5 text-green-600" />
-                  HACCP Certified
+                  Bersertifikat HACCP
                 </div>
                 <div className="flex items-center gap-2 text-sm text-zinc-600">
                   <CheckCircle className="w-5 h-5 text-green-600" />
@@ -226,34 +226,34 @@ export default async function ProdukDetailPage({
         <div className="container">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-zinc-900 mb-8 text-center">
-              Why Choose Our {product.nama}?
+              Mengapa Memilih {product.nama} Kami?
             </h2>
             <div className="grid gap-6 md:grid-cols-3">
               <div className="text-center">
                 <div className="w-16 h-16 bg-brand-100 text-brand-600 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Shield className="w-8 h-8" />
                 </div>
-                <h3 className="text-lg font-semibold text-zinc-900 mb-2">Quality Assured</h3>
+                <h3 className="text-lg font-semibold text-zinc-900 mb-2">Kualitas Terjamin</h3>
                 <p className="text-sm text-zinc-600">
-                  Every batch tested for purity and quality standards
+                  Setiap batch diuji untuk kemurnian dan standar kualitas
                 </p>
               </div>
               <div className="text-center">
                 <div className="w-16 h-16 bg-brand-100 text-brand-600 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Globe className="w-8 h-8" />
                 </div>
-                <h3 className="text-lg font-semibold text-zinc-900 mb-2">Global Export</h3>
+                <h3 className="text-lg font-semibold text-zinc-900 mb-2">Ekspor Global</h3>
                 <p className="text-sm text-zinc-600">
-                  Trusted by customers in over 30 countries worldwide
+                  Dipercaya oleh pelanggan di lebih dari 30 negara di seluruh dunia
                 </p>
               </div>
               <div className="text-center">
                 <div className="w-16 h-16 bg-brand-100 text-brand-600 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Award className="w-8 h-8" />
                 </div>
-                <h3 className="text-lg font-semibold text-zinc-900 mb-2">Premium Grade</h3>
+                <h3 className="text-lg font-semibold text-zinc-900 mb-2">Grade Premium</h3>
                 <p className="text-sm text-zinc-600">
-                  Only the finest selection makes it to our products
+                  Hanya pilihan terbaik yang masuk ke dalam produk kami
                 </p>
               </div>
             </div>

@@ -23,13 +23,13 @@ export function Certifications({ items }: { items: Certification[] }) {
           className="text-center max-w-3xl mx-auto mb-12"
         >
           <span className="inline-block px-4 py-2 mb-4 text-sm font-semibold text-brand-600 bg-white rounded-full">
-            Quality Assurance
+            Jaminan Kualitas
           </span>
           <h2 className="text-3xl md:text-4xl font-bold text-zinc-900 mb-4">
-            Internationally <span className="text-brand-600">Certified</span> Excellence
+            Keunggulan yang Telah <span className="text-brand-600">Bersertifikat</span> Internasional
           </h2>
           <p className="text-lg text-zinc-600">
-            Our commitment to quality is validated by leading international certification bodies
+            Komitmen kami terhadap kualitas divalidasi oleh lembaga sertifikasi internasional terkemuka
           </p>
         </motion.div>
 
@@ -72,7 +72,7 @@ export function Certifications({ items }: { items: Certification[] }) {
             href="/sertifikasi"
             className="inline-flex items-center gap-2 text-brand-600 hover:text-brand-700 font-semibold transition-colors"
           >
-            View All Certifications
+            Lihat Semua Sertifikasi
             <Award className="w-5 h-5" />
           </a>
         </motion.div>

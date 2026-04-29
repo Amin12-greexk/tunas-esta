@@ -31,13 +31,13 @@ export function NewsSection({ articles }: { articles: NewsArticle[] }) {
           className="text-center max-w-3xl mx-auto mb-16"
         >
           <span className="inline-block px-4 py-2 mb-4 text-sm font-semibold text-brand-600 bg-brand-50 rounded-full">
-            Latest Updates
+            Pembaruan Terkini
           </span>
           <h2 className="text-4xl md:text-5xl font-bold text-zinc-900 mb-6">
-            News & Insights
+            Berita &amp; Wawasan
           </h2>
           <p className="text-lg text-zinc-600">
-            Stay updated with the latest developments, industry trends, and company achievements
+            Tetap terupdate dengan perkembangan terbaru, tren industri, dan pencapaian perusahaan
           </p>
         </motion.div>
 
@@ -96,7 +96,7 @@ export function NewsSection({ articles }: { articles: NewsArticle[] }) {
                       )}
                       <span className="flex items-center gap-1">
                         <Clock className="w-3.5 h-3.5" />
-                        3 min read
+                        3 menit baca
                       </span>
                     </div>
 
@@ -114,7 +114,7 @@ export function NewsSection({ articles }: { articles: NewsArticle[] }) {
 
                     {/* Read More */}
                     <span className="inline-flex items-center gap-1 text-sm font-semibold text-brand-600 group-hover:text-brand-700">
-                      Read More
+                      Baca Selengkapnya
                       <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                     </span>
                   </div>
@@ -136,7 +136,7 @@ export function NewsSection({ articles }: { articles: NewsArticle[] }) {
             href="/berita"
             className="inline-flex items-center gap-2 px-8 py-4 font-semibold text-white bg-gradient-to-r from-brand-500 to-brand-600 rounded-full hover:from-brand-600 hover:to-brand-700 transition-all duration-300 shadow-xl hover:shadow-2xl hover:scale-105"
           >
-            View All News
+            Lihat Semua Berita
             <ArrowRight className="w-5 h-5" />
           </Link>
         </motion.div>

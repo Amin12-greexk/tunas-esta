@@ -14,6 +14,8 @@ import inquiry from "../schemas/inquiry";
 import tentang from "../schemas/tentang"; 
 import featuresLocalized from "../schemas/features-localized";
 import navLink from "../schemas/object/navLink";
+import localizedString from "../schemas/object/localizedString";
+import localizedBlock from "../schemas/object/localizedBlock";
 
 export const schemaTypes = [
   settings,
@@ -31,4 +33,6 @@ export const schemaTypes = [
   tentang,
   featuresLocalized,
   navLink,
+  localizedString,
+  localizedBlock,
 ];

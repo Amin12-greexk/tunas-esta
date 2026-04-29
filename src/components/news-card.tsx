@@ -50,7 +50,7 @@ export function NewsCard({
             <div className="absolute top-4 right-4 z-20">
               <div className="px-3 py-1.5 bg-gradient-to-r from-brand-500 to-brand-600 text-white rounded-full text-xs font-bold flex items-center gap-1 shadow-lg">
                 <TrendingUp className="w-3 h-3" />
-                Featured
+                Unggulan
               </div>
             </div>
           )}
@@ -110,7 +110,7 @@ export function NewsCard({
                 )}
                 <span className="flex items-center gap-1">
                   <Clock className="w-4 h-4" />
-                  {readingTime} min read
+                  {readingTime} menit baca
                 </span>
               </div>
               {viewCount > 0 && (
@@ -146,7 +146,7 @@ export function NewsCard({
                 ))}
                 {tags.length > 4 && (
                   <span className="px-2.5 py-1 bg-zinc-100 text-zinc-500 text-xs rounded-full">
-                    +{tags.length - 4} more
+                    +{tags.length - 4} lainnya
                   </span>
                 )}
               </div>
@@ -155,7 +155,7 @@ export function NewsCard({
             {/* Read More Link */}
             <div className="mt-auto pt-4 border-t border-zinc-100">
               <span className="inline-flex items-center gap-2 text-brand-600 font-semibold group-hover:text-brand-700 transition-colors">
-                Read Article
+                Baca Artikel
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </span>
             </div>

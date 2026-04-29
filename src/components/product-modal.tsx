@@ -37,11 +37,11 @@ export function ProductModal({ product, isOpen, onClose }: ProductModalProps) {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center">
       {/* Backdrop */}
-      <div 
+      <div
         className="absolute inset-0 bg-black/50 backdrop-blur-sm"
         onClick={onClose}
       />
-      
+
       {/* Modal */}
       <div className="relative bg-white rounded-3xl shadow-2xl max-w-4xl w-full mx-4 max-h-[90vh] overflow-hidden">
         {/* Close Button */}
@@ -73,12 +73,12 @@ export function ProductModal({ product, isOpen, onClose }: ProductModalProps) {
                 </div>
               </div>
             )}
-            
+
             {/* Quality Badge */}
             <div className="absolute top-4 left-4">
               <div className="bg-white/90 backdrop-blur-sm text-green-600 text-sm font-bold px-4 py-2 rounded-full shadow-lg flex items-center gap-2">
                 <Star className="w-4 h-4 fill-current" />
-                Premium Quality
+                Kualitas Premium
               </div>
             </div>
           </div>
@@ -122,7 +122,7 @@ export function ProductModal({ product, isOpen, onClose }: ProductModalProps) {
 
             {/* CTA Section */}
             <div className="space-y-4">
-              <div className="bg-gradient-to-r from-green-50 to-blue-50 rounded-2xl p-6 border border-green-200">
+              {/* <div className="bg-gradient-to-r from-green-50 to-blue-50 rounded-2xl p-6 border border-green-200">
                 <h4 className="text-lg font-semibold text-gray-900 mb-3">
                   Tertarik dengan Produk Ini?
                 </h4>
@@ -137,11 +137,11 @@ export function ProductModal({ product, isOpen, onClose }: ProductModalProps) {
                     <span>Email Inquiry</span>
                   </button>
                 </div>
-              </div>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
       </div>
+    </div>
   );
 }

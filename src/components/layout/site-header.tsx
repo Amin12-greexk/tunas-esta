@@ -264,28 +264,6 @@ export function SiteHeader({ logoUrl, siteTitle, navItems = [] }: SiteHeaderProp
 
         {/* Desktop CTA */}
         <div className="hidden lg:flex items-center gap-3">
-          <div className="relative">
-            <div className="flex items-center rounded-xl border border-gray-200/70 bg-white/70 backdrop-blur px-3 py-2 shadow-sm gap-1.5">
-              {["id", "en", "zh"].map(code => {
-                const label = code === "id" ? t("lang.id", "ID") : code === "en" ? t("lang.en", "EN") : t("lang.zh", "ZH");
-                const active = language === code;
-                return (
-                  <button
-                    key={code}
-                    onClick={() => handleLanguageChange(code as "id" | "en" | "zh")}
-                    className={`px-3 py-1 rounded-lg text-xs font-semibold transition-all ${
-                      active
-                        ? "bg-gradient-to-r from-green-600 to-emerald-600 text-white shadow"
-                        : "text-gray-700 hover:bg-green-50"
-                    }`}
-                    aria-pressed={active}
-                  >
-                    {label}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
 
           <Link
             href="/kontak"
@@ -360,27 +338,6 @@ export function SiteHeader({ logoUrl, siteTitle, navItems = [] }: SiteHeaderProp
               {/* Items */}
               <div className="flex-1 overflow-y-auto">
                 <nav className="p-4 space-y-1.5">
-                  {/* Language Toggle Mobile */}
-                  <div className="flex items-center gap-2 mb-4">
-                    {["id", "en", "zh"].map(code => {
-                      const label = code === "id" ? t("lang.id", "ID") : code === "en" ? t("lang.en", "EN") : t("lang.zh", "ZH");
-                      const active = language === code;
-                      return (
-                        <button
-                          key={code}
-                          onClick={() => handleLanguageChange(code as "id" | "en" | "zh")}
-                          className={`flex-1 px-3 py-2 rounded-lg text-xs font-semibold transition-all ${
-                            active
-                              ? "bg-gradient-to-r from-green-600 to-emerald-600 text-white shadow"
-                              : "bg-white border border-gray-200 text-gray-700"
-                          }`}
-                          aria-pressed={active}
-                        >
-                          {label}
-                        </button>
-                      );
-                    })}
-                  </div>
 
                   {NAV.map(item => {
                     const submenuItems = (item.submenu ?? []).flatMap(sub =>
@@ -488,7 +445,7 @@ export function SiteHeader({ logoUrl, siteTitle, navItems = [] }: SiteHeaderProp
                   <p className="text-xs text-gray-600 font-medium">
                     © {new Date().getFullYear()} {siteTitle}
                   </p>
-                  <p className="text-[10px] text-gray-500 mt-1">All rights reserved</p>
+                  <p className="text-[10px] text-gray-500 mt-1">Hak cipta dilindungi</p>
                 </div>
               </div>
             </SheetContent>
