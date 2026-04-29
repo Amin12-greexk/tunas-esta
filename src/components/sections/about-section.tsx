@@ -78,7 +78,7 @@ export function AboutSection() {
           "2010: Sertifikasi HACCP dan Halal MUI pertama",
           "2015: Pembukaan fasilitas produksi modern di Jakarta",
           "2020: Ekspansi ke pasar Eropa dan Amerika",
-          "2024: Pencapaian sertifikasi ISO 22000:2018 terbaru"
+          "2024: Pencapaian sertifikasi ISO 22000:2026 terbaru"
         ],
         highlight: "Dari startup lokal menjadi pemimpin industri global"
       }
@@ -167,10 +167,9 @@ export function AboutSection() {
 
       <div className="max-w-7xl mx-auto px-4 relative z-10">
         {/* Section Header */}
-        <div 
-          className={`text-center mb-20 transition-all duration-1000 ${
-            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
-          }`}
+        <div
+          className={`text-center mb-20 transition-all duration-1000 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
+            }`}
         >
           <div className="inline-block px-6 py-3 bg-gradient-to-r from-green-100 to-blue-100 text-green-700 rounded-full text-sm font-semibold mb-6 shadow-sm">
             Tentang TUNAS ESTA INDONESIA
@@ -187,10 +186,9 @@ export function AboutSection() {
         </div>
 
         {/* Stats Counter */}
-        <div 
-          className={`grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-20 transition-all duration-1000 delay-300 ${
-            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
-          }`}
+        <div
+          className={`grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-20 transition-all duration-1000 delay-300 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
+            }`}
         >
           {stats.map((stat, index) => (
             <div
@@ -208,10 +206,9 @@ export function AboutSection() {
         {/* Main Content */}
         <div className="grid lg:grid-cols-2 gap-16 items-start mb-20">
           {/* Tab Navigation & Content */}
-          <div 
-            className={`transition-all duration-1000 delay-500 ${
-              isVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-10"
-            }`}
+          <div
+            className={`transition-all duration-1000 delay-500 ${isVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-10"
+              }`}
           >
             {/* Tab Navigation */}
             <div className="flex gap-2 mb-8 bg-white rounded-2xl p-2 shadow-lg">
@@ -219,11 +216,10 @@ export function AboutSection() {
                 <button
                   key={tab.id}
                   onClick={() => setActiveTab(index)}
-                  className={`flex items-center gap-2 px-6 py-4 rounded-xl font-semibold transition-all duration-300 flex-1 ${
-                    activeTab === index
+                  className={`flex items-center gap-2 px-6 py-4 rounded-xl font-semibold transition-all duration-300 flex-1 ${activeTab === index
                       ? "bg-gradient-to-r from-green-500 to-green-600 text-white shadow-lg"
                       : "text-gray-600 hover:text-green-600 hover:bg-green-50"
-                  }`}
+                    }`}
                 >
                   <tab.icon className="w-5 h-5" />
                   <span className="hidden sm:block">{tab.title}</span>
@@ -236,7 +232,7 @@ export function AboutSection() {
               <h3 className="text-3xl font-bold text-gray-900 mb-6">
                 {tabs[activeTab].content.title}
               </h3>
-              
+
               <p className="text-gray-600 leading-relaxed mb-8 text-lg">
                 {tabs[activeTab].content.description}
               </p>
@@ -258,10 +254,9 @@ export function AboutSection() {
           </div>
 
           {/* Achievements Grid */}
-          <div 
-            className={`transition-all duration-1000 delay-700 ${
-              isVisible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-10"
-            }`}
+          <div
+            className={`transition-all duration-1000 delay-700 ${isVisible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-10"
+              }`}
           >
             <div className="grid gap-6">
               {achievements.map((achievement, index) => (
@@ -290,7 +285,7 @@ export function AboutSection() {
             <div className="mt-8 bg-gradient-to-br from-green-500 to-blue-600 rounded-2xl p-8 text-white relative overflow-hidden">
               <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -mr-16 -mt-16"></div>
               <div className="absolute bottom-0 left-0 w-24 h-24 bg-white/5 rounded-full -ml-12 -mb-12"></div>
-              
+
               <div className="relative z-10">
                 <h4 className="text-2xl font-bold mb-4">Lihat Fasilitas Kami</h4>
                 <p className="text-green-100 mb-6 leading-relaxed">
@@ -306,17 +301,16 @@ export function AboutSection() {
         </div>
 
         {/* Bottom CTA */}
-        <div 
-          className={`text-center transition-all duration-1000 delay-1000 ${
-            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
-          }`}
+        <div
+          className={`text-center transition-all duration-1000 delay-1000 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
+            }`}
         >
           <div className="bg-white rounded-3xl p-12 shadow-2xl border border-gray-100 max-w-4xl mx-auto">
             <h3 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
               Siap Berkolaborasi dengan Kami?
             </h3>
             <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-              Bergabunglah dengan ratusan mitra global yang telah mempercayakan kebutuhan 
+              Bergabunglah dengan ratusan mitra global yang telah mempercayakan kebutuhan
               sarang walet premium mereka kepada TUNAS ESTA INDONESIA
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

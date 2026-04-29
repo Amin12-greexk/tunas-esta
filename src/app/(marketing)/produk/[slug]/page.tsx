@@ -117,9 +117,8 @@ export default async function ProdukDetailPage({
                   {[1, 2, 3, 4].map((i) => (
                     <button
                       key={i}
-                      className={`relative aspect-square rounded-lg overflow-hidden bg-zinc-100 ${
-                        i === 1 ? "ring-2 ring-brand-600" : ""
-                      }`}
+                      className={`relative aspect-square rounded-lg overflow-hidden bg-zinc-100 ${i === 1 ? "ring-2 ring-brand-600" : ""
+                        }`}
                       aria-label={`Thumbnail ${i}`}
                     >
                       <div className="absolute inset-0 bg-zinc-200" />
@@ -213,7 +212,7 @@ export default async function ProdukDetailPage({
                 </div>
                 <div className="flex items-center gap-2 text-sm text-zinc-600">
                   <CheckCircle className="w-5 h-5 text-green-600" />
-                  ISO 22000:2018
+                  ISO 22000:2026
                 </div>
               </div>
             </div>

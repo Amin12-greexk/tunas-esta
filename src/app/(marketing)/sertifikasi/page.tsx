@@ -116,7 +116,7 @@ export default async function SertifikasiPage() {
                   Butuh salinan resmi, audit, atau rincian kepatuhan?
                 </h3>
                 <p className="mt-3 text-zinc-600">
-                  Dapatkan paket sertifikat terbaru kami (HACCP, ISO 22000:2018, Halal MUI, BPOM) atau hubungi tim kami untuk verifikasi dan pendaftaran vendor.
+                  Dapatkan paket sertifikat terbaru kami (HACCP, ISO 22000:2026, Halal MUI, BPOM) atau hubungi tim kami untuk verifikasi dan pendaftaran vendor.
                 </p>
 
                 <div className="mt-8 flex flex-col sm:flex-row gap-3">
