@@ -254,9 +254,8 @@ export default function KontakPage() {
                 <button
                   type="submit"
                   disabled={isSubmitting || isSubmitted}
-                  className={`w-full px-8 py-4 font-semibold text-white rounded-xl transition-all duration-300 flex items-center justify-center gap-2 ${
-                    isSubmitted ? "bg-green-600 hover:bg-green-700" : "bg-brand-600 hover:bg-brand-700 hover:shadow-xl"
-                  } ${isSubmitting ? "opacity-70 cursor-not-allowed" : ""}`}
+                  className={`w-full px-8 py-4 font-semibold text-white rounded-xl transition-all duration-300 flex items-center justify-center gap-2 ${isSubmitted ? "bg-green-600 hover:bg-green-700" : "bg-brand-600 hover:bg-brand-700 hover:shadow-xl"
+                    } ${isSubmitting ? "opacity-70 cursor-not-allowed" : ""}`}
                   aria-live="polite"
                 >
                   {isSubmitted ? (
@@ -333,7 +332,7 @@ export default function KontakPage() {
                       <div className="w-10 h-10 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center">
                         <Phone className="w-5 h-5" />
                       </div>
-                    <div>
+                      <div>
                         <p className="font-semibold text-zinc-900">{t("contact.quick.call", "Telepon")}</p>
                         <p className="text-sm text-zinc-600">{t("contact.quick.call.desc", "Senin-Jumat 08.00-17.00")}</p>
                       </div>
@@ -348,7 +347,7 @@ export default function KontakPage() {
                       <div className="w-10 h-10 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center">
                         <Mail className="w-5 h-5" />
                       </div>
-                    <div>
+                      <div>
                         <p className="font-semibold text-zinc-900">{t("contact.quick.mail", "Email")}</p>
                         <p className="text-sm text-zinc-600">{t("contact.quick.mail.desc", "Kami akan membalas dalam 24 jam")}</p>
                       </div>
@@ -367,11 +366,11 @@ export default function KontakPage() {
       {/* FAQ Section */}
       <section className="py-16 bg-gradient-to-b from-white to-zinc-50">
         <div className="container">
-            <div className="max-w-3xl mx-auto">
-              <div className="text-center mb-12">
+          <div className="max-w-3xl mx-auto">
+            <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-zinc-900 mb-4">{t("contact.faq.title", "Pertanyaan yang Sering Diajukan")}</h2>
               <p className="text-zinc-600">{t("contact.faq.desc", "Temukan jawaban atas pertanyaan umum tentang produk dan layanan kami")}</p>
-              </div>
+            </div>
 
             <div className="space-y-4">
               {[
@@ -385,7 +384,7 @@ export default function KontakPage() {
                 },
                 {
                   q: "Sertifikasi apa saja yang dimiliki?",
-                  a: "Kami tersertifikasi HACCP, ISO 22000:2018, Halal MUI, dan BPOM. Semua produk memenuhi standar keamanan pangan internasional.",
+                  a: "Kami tersertifikasi HACCP, ISO 22000:2026. Semua produk memenuhi standar keamanan pangan internasional.",
                 },
                 {
                   q: "Bagaimana menjadi distributor?",
