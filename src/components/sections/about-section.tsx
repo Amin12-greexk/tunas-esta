@@ -131,7 +131,7 @@ export function AboutSection() {
     {
       icon: Globe,
       title: "Jangkauan Global",
-      description: "15+ negara di Asia, Eropa, dan Amerika",
+      description: "",
       color: "from-green-500 to-green-600"
     },
     {
@@ -217,8 +217,8 @@ export function AboutSection() {
                   key={tab.id}
                   onClick={() => setActiveTab(index)}
                   className={`flex items-center gap-2 px-6 py-4 rounded-xl font-semibold transition-all duration-300 flex-1 ${activeTab === index
-                      ? "bg-gradient-to-r from-green-500 to-green-600 text-white shadow-lg"
-                      : "text-gray-600 hover:text-green-600 hover:bg-green-50"
+                    ? "bg-gradient-to-r from-green-500 to-green-600 text-white shadow-lg"
+                    : "text-gray-600 hover:text-green-600 hover:bg-green-50"
                     }`}
                 >
                   <tab.icon className="w-5 h-5" />
