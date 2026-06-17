@@ -114,10 +114,10 @@ export default function ApaItuSarangBurungWaletContent() {
               className="relative aspect-[4/3] w-full rounded-3xl overflow-hidden shadow-lg"
             >
               <Image
-                src="/images/hero-walet.jpg"
+                src="/images/sarang.jpg"
                 alt="Sarang burung walet"
                 fill
-                className="object-cover"
+                className="object-cover object-left"
                 priority
               />
             </motion.div>
