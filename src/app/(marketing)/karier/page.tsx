@@ -6,9 +6,7 @@ import { fetchSanity } from "../../../lib/sanity.client";
 import { qAllKarier } from "../../../lib/sanity.queries";
 import { JobCard } from "../../../components/job-card";
 import { Briefcase, Users, Target, Heart, Clock } from "lucide-react";
-import InteractiveBird from "../../../components/visuals/InteractiveBird";
 import { useI18n } from "@/lib/i18n";
-// import type { AnimationMap } from "../../../components/visuals/InteractiveBird";
 
 type Slug = { current: string };
 
@@ -61,34 +59,8 @@ export default function KarierPage() {
     { code: "administration", label: t("careers.filter.admin", "Administrasi") },
   ];
 
-  // === Animation map (9 kolom × 6 baris — sesuaikan row bila berbeda) ===
-  const owlAnimationMap /* : AnimationMap */ = {
-    FLY_FLAP:   { row: 1, frames: 9, fps: 14 },
-    FLY_GLIDE:  { row: 0, frames: 9, fps: 10 },
-    FLEE_FLAP:  { row: 2, frames: 9, fps: 20 },
-    LAND:       { row: 3, frames: 9, fps: 16, loop: false },
-    TAKEOFF:    { row: 0, frames: 9, fps: 16, loop: false },
-    PERCH_IDLE:   { row: 5, frames: 9, fps: 6 },
-    PERCH_LOOK_L: { row: 4, frames: 9, fps: 10, loop: false },
-    PERCH_LOOK_R: { row: 4, frames: 9, fps: 10, loop: false },
-    PERCH_PREEN:  { row: 4, frames: 9, fps: 12, loop: false },
-    PERCH_PECK:   { row: 4, frames: 9, fps: 12, loop: false },
-    SEARCH_GLIDE: { row: 0, frames: 9, fps: 10 },
-  };
-
   return (
     <>
-      <InteractiveBird
-        spriteSheetSrc="/bird.png"
-        birdSize={85}
-        flySpeed={180}
-        mouseRepelDistance={150}
-        spriteCols={9}
-        spriteRows={6}
-        animationMap={owlAnimationMap}
-        perchSelectors={['h1', 'button', '.perch-spot']}
-      />
-
       <main className="min-h-screen">
         {/* Hero */}
         <section className="relative py-24 bg-gradient-to-br from-brand-600 via-brand-700 to-brand-800 overflow-hidden">

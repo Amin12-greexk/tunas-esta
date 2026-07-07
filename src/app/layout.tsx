@@ -4,6 +4,7 @@ import "./globals.css";
 import type { Metadata } from "next";
 import { SiteHeader, type NavItem } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
+import GlobalBird from "@/components/visuals/global-bird";
 import { fetchSanity } from "@/lib/sanity.client";
 import { qSettings, qNavigation } from "@/lib/sanity.queries";
 import { AppProviders } from "./providers";
@@ -136,6 +137,7 @@ export default async function RootLayout({
     <html lang={locale} suppressHydrationWarning>
       <body className="min-h-screen bg-white text-zinc-800 antialiased">
         <AppProviders>
+          <GlobalBird />
           <SiteHeader
             logoUrl={settings?.logoUrl}
             siteTitle={settings?.siteTitle ?? "TUNAS ESTA INDONESIA"}

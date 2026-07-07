@@ -46,37 +46,10 @@ export default async function SertifikasiPage() {
         </div>
       </section>
 
-      {/* Benefits Section */}
-      <section className="py-16 bg-gradient-to-b from-white to-zinc-50">
-        <div className="container">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-zinc-900 mb-4">Mengapa Sertifikasi Penting</h2>
-            <p className="text-lg text-zinc-600 max-w-2xl mx-auto">
-              Sertifikasi kami memastikan setiap produk memenuhi standar internasional tertinggi
-            </p>
-          </div>
-
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-            {certBenefits.map((benefit) => (
-              <div key={benefit.title} className="group">
-                <div className="relative p-6 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 h-full">
-                  <div className="inline-flex items-center justify-center w-14 h-14 mb-4 text-brand-600 bg-brand-50 rounded-xl group-hover:scale-110 transition-transform">
-                    <benefit.icon className="w-7 h-7" aria-hidden="true" />
-                  </div>
-                  <h3 className="text-lg font-semibold text-zinc-900 mb-2">{benefit.title}</h3>
-                  <p className="text-sm text-zinc-600">{benefit.description}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Certifications Grid */}
       <section className="py-16 bg-white">
         <div className="container">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-zinc-900 mb-4">Sertifikasi Aktif Kami</h2>
             <p className="text-lg text-zinc-600">Klik pada sertifikat untuk melihat detailnya</p>
           </div>
 
